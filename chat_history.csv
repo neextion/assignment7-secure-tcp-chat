@@ -1,0 +1,5 @@
+timestamp,sender,receiver,message_type,message
+13:42:01,ClientA,ClientB,private,hello there
+13:42:12,ClientA,ALL,broadcast,[PM to ClientB] hello there
+13:42:18,ClientB,ALL,broadcast,[PM from ClientA] hello there
+13:42:26,ClientA,ClientA,private,"hi ClientA, got your message"
